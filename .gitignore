@@ -1,2 +1,5 @@
 /.vscode
 /build
+
+# Configuración local y secretos
+.claude/settings.local.json
